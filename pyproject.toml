@@ -1,5 +1,5 @@
 [project]
-name = "my-notes-app"
+name = "Notes by kimurakkkk"
 version = "1.0.0"
 description = "Android приложение для заметок"
 requires-python = ">=3.10"
