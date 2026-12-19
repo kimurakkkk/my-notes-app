@@ -1,13 +1,10 @@
 
-import os
 import flet as ft
-from dotenv import load_dotenv
 from supabase import create_client
+from config import SUPABASE_URL, SUPABASE_KEY
 
-load_dotenv()
-
-url = os.getenv("SUPABASE_URL")
-key = os.getenv("SUPABASE_KEY")
+url = SUPABASE_URL
+key = SUPABASE_KEY
 
 if not url or not key:
     raise ValueError("Не найдены SUPABASE_URL или SUPABASE_KEY в .env")
